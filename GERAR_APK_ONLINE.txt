@@ -1,0 +1,19 @@
+GERAR O APK ONLINE (SEM INSTALAR ANDROID STUDIO NO PC)
+
+Este pacote contém o projeto Android nativo e uma configuração GitHub Actions
+para compilar automaticamente o APK em um servidor online.
+
+1. Extraia o ZIP no celular ou computador.
+2. Crie um repositório no GitHub e envie todos os arquivos e pastas deste projeto.
+3. Abra a aba Actions do repositório.
+4. Escolha “Gerar APK Android” e toque em “Run workflow” (ou envie um commit).
+5. Quando terminar, abra a execução concluída e baixe o artefato
+   “Bomberman-APK-debug”. Dentro dele estará app-debug.apk.
+6. Transfira o APK para o Android, toque nele e permita instalar apps dessa origem.
+
+IMPORTANTE:
+- Este pacote ainda NÃO é o APK instalado/compilado; é o projeto preparado para
+  compilar automaticamente online.
+- A compilação pode falhar se houver incompatibilidade no projeto ou nas versões
+  de ferramentas. Se isso ocorrer, será preciso corrigir o erro.
+- APK debug é para teste, não uma versão publicada na Play Store.
